@@ -1,4 +1,4 @@
-# SWORD AND COMIC（忍者对战 C 版）
+# SWORD AND COMIC
 
 > 用 C 语言 + SDL2 从零开发的 2D 忍者对战格斗游戏，支持本地双人同屏对战。
 > 大一 C 语言学习项目，由 Scratch 版《忍者对战》移植而来，持续更新中。
