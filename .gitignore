@@ -1,0 +1,5 @@
+﻿# Visual Studio 缓存与编译产物
+.vs/
+bin/
+build/
+*.user
